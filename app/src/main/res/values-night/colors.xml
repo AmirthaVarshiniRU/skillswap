@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark Warm Color Palette -->
+    <color name="primary">#FFB58D</color>
+    <color name="onPrimary">#542100</color>
+    <color name="primaryContainer">#773100</color>
+    <color name="onPrimaryContainer">#FFDBCA</color>
+
+    <color name="secondary">#E6BEAC</color>
+    <color name="onSecondary">#432A1E</color>
+    <color name="secondaryContainer">#5C4033</color>
+    <color name="onSecondaryContainer">#FFDCCF</color>
+
+    <color name="tertiary">#CFC890</color>
+    <color name="onTertiary">#353107</color>
+    <color name="tertiaryContainer">#4D481C</color>
+    <color name="onTertiaryContainer">#ECE4AA</color>
+
+    <color name="background">#201A18</color>
+    <color name="onBackground">#EDE0DB</color>
+    <color name="surface">#201A18</color>
+    <color name="onSurface">#EDE0DB</color>
+</resources>
